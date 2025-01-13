@@ -1,5 +1,3 @@
-You can create your very own theme for your printer! 
-
 # **Prerequisites**
 * Windows Computer
 * USART HMI Software (We can not supply this to you. You must find it on your own. Always make sure a file is safe before downloading it!)
